@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm @debugpatidar
 
-<!--
-**debugpatidar/debugpatidar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 About Me
+- 🎓 **Student / Aspiring Developer**
+- 💻 Currently building my foundation in **[Insert Language, e.g., Python or JavaScript]**.
+- 🛠️ Interested in **Web Development** and **Software Engineering**.
+- 🎯 My goal for **HackByte 4.0** is to build a functional project from scratch and collaborate with a team.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack (Learning)
+- **Languages:** HTML, CSS, [Your Language]
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 GitHub Stats
+![My GitHub Stats](https://github-readme-stats.vercel.app)
+
